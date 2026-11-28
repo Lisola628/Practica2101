@@ -86,7 +86,7 @@ input[type=text]{width:11em}
 <div class="page-wrap">
 <header class="exam-header">
   <h1>SPAN 2101 — Examen de práctica para el final</h1>
-  <p>Capítulos 12, 13 y 14 · Fall 2026 · 14 secciones · 68 preguntas</p>
+  <p>Capítulos 12, 13 y 14 · Fall 2026 · 15 secciones · 77 preguntas</p>
 </header>
 <div class="info-box" role="note">
   <p><strong>How this practice exam works</strong></p>
@@ -142,7 +142,12 @@ const SECTIONS=[
  {q:'___ (No usar) el celular en clase.',a:['No uses'],exp:'Negative tú commands use the present subjunctive tú form: usar → no uses.'},
  {q:'___ (Hacer) la tarea esta noche.',a:['Haz'],exp:'Hacer has an irregular affirmative tú command: haz.'},
  {q:'___ (No llegar) tarde al examen.',a:['No llegues'],exp:'Negative command = subjunctive. Verbs ending in -gar change g → gu to keep the sound: no llegues.'},
- {q:'___ (Poner) los libros en la mochila.',a:['Pon'],exp:'Poner has an irregular affirmative tú command: pon.'}]},
+ {q:'___ (Poner) los libros en la mochila.',a:['Pon'],exp:'Poner has an irregular affirmative tú command: pon.'},
+ {q:'___ (No poner) los pies en el sofá.',a:['No pongas'],exp:'The irregular form pon is only for affirmative commands. Negative commands use the subjunctive, built on the yo form: pongo → no pongas.'},
+ {q:'___ (Decir) siempre la verdad.',a:['Di'],exp:'Decir has an irregular affirmative tú command: di. It has no accent mark.'},
+ {q:'___ (No ir) al centro en carro; no hay dónde estacionar.',a:['No vayas'],exp:'The affirmative command of ir is ve, but the negative uses the subjunctive: no vayas.'},
+ {q:'___ (No buscar) más excusas.',a:['No busques'],exp:'Negative command = subjunctive. Verbs ending in -car change c → qu to keep the sound: no busques.'},
+ {q:'___ (No tener) miedo del examen.',a:['No tengas'],exp:'The affirmative command of tener is ten, but the negative uses the subjunctive, built on the yo form: tengo → no tengas.'}]},
 {cap:12,color:C12,title:'Gramática: Subjuntivo, introducción',type:'mc',
  instr:'Indicate the correct answer.',
  items:[
@@ -161,6 +166,13 @@ const SECTIONS=[
  {a:'escultura',exp:'Una escultura is a sculpture; it can be made of metal. Una tells you the noun is feminine.'},
  {a:'actriz',exp:'La actriz is the actress who has the main role in the play.'},
  {a:'escenario',exp:'El escenario is the stage: salió al escenario = she came out on stage.'}]},
+{cap:13,color:C13,title:'Vocabulario: ¿Arte o artesanía?',type:'mc',
+ instr:'Indicate the correct answer. Remember: el arte includes painting, sculpture and drawing; la artesanía is handmade crafts such as ceramics, baskets and weavings.',
+ items:[
+ {q:'En el mercado venden ___ típica de la región: canastas, cerámica y tejidos hechos a mano.',opts:['arte','artesanía','pintura','escultura'],a:'artesanía',exp:'Baskets, ceramics and handmade weavings are crafts: artesanía. The adjective típica is feminine, and arte is masculine in the singular (el arte típico).'},
+ {q:'El dibujo, la pintura y la escultura son tres formas de ___.',opts:['artesanía','tejidos','arte','cerámica'],a:'arte',exp:'Drawing, painting and sculpture are fine arts: arte. Artesanía is for handmade crafts.'},
+ {q:'El museo de ___ moderno tiene cuadros de pintores de todo el mundo.',opts:['artesanía','arte','cerámica','tejidos'],a:'arte',exp:'A museum with paintings is a museo de arte. Moderno is masculine, which matches el arte.'},
+ {q:'Mi abuela hace canastas a mano. Sus canastas son una ___ muy bonita.',opts:['arte','artesanía','cuadro','dibujo'],a:'artesanía',exp:'Something made by hand, like a basket, is artesanía. Una and bonita tell you the noun is feminine.'}]},
 {cap:13,color:C13,title:'Vocabulario: Números ordinales',type:'mc',
  instr:'Indicate the correct answer.',
  items:[
@@ -236,7 +248,7 @@ const SECTIONS=[
  {q:'Pagué veinte dólares ___ las entradas.',opts:['por','para'],a:'por',exp:'Por = in exchange for: pagar dinero por algo.'},
  {q:'Estudio español ___ poder viajar a Colombia.',opts:['por','para'],a:'para',exp:'Para + infinitive expresses purpose: in order to.'}]}
 ];
-const ROM=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV'];
+const ROM=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV'];
 const TOTAL=SECTIONS.reduce((n,s)=>n+s.items.length,0);
 const secScore=new Array(SECTIONS.length).fill(null);
 let lastInput=null;
